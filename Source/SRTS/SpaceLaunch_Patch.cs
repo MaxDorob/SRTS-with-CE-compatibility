@@ -16,7 +16,7 @@ namespace SRTS
         {
             if (ModsConfig.OdysseyActive)
             {
-                var srtsComp = launchable.parent.TryGetComp<CompLaunchableSRTS>();
+                var srtsComp = launchable?.parent.TryGetComp<CompLaunchableSRTS>();
                 if (srtsComp != null && target.HasWorldObject && target.Tile.LayerDef == PlanetLayerDefOf.Orbit && !SRTSMod.GetStatFor<bool>(srtsComp.parent.def.defName, StatName.spaceFaring))
                 {
                     Messages.Message("SRTSNotAbleToLandInSpace".Translate(), MessageTypeDefOf.RejectInput, false);
