@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+	<!-- 沒有奧德賽 DLC 時，原版穿梭機相關程式碼仍會被 SRTS 使用。
+	     這些翻譯僅在沒有奧德賽時載入，因此不會覆蓋官方奧德賽翻譯。 -->
+
+	<!-- 世界地圖發射花費 -->
+	<FuelAmount>{0} {1}</FuelAmount>
+
+	<!-- 客運穿梭機指令 -->
+	<CommandRefuelShuttle>為飛船加油</CommandRefuelShuttle>
+	<CommandRefuelShuttleFromCargo>從貨艙加油</CommandRefuelShuttleFromCargo>
+	<CommandRefuelShuttleFromCargoDesc>使用貨艙中儲存的燃料為飛船加油。</CommandRefuelShuttleFromCargoDesc>
+	<NoFuelInShuttle>飛船內沒有燃料</NoFuelInShuttle>
+	<ShuttleFullyFueled>飛船燃料已滿</ShuttleFullyFueled>
+	<RefuelShuttleCount>為飛船加入 {0} 單位化合燃料</RefuelShuttleCount>
+
+	<!-- 發射與裝載 -->
+	<CommandShuttleNoPilot>需要駕駛員</CommandShuttleNoPilot>
+	<ConfirmShuttleNotEnoughFuelToReturn>飛船只有 {0} 單位化合燃料，但返程需要 {1} 單位。仍要發射嗎？</ConfirmShuttleNotEnoughFuelToReturn>
+	<CannotLoadIntoShuttle>無法將 {0} 裝入飛船</CannotLoadIntoShuttle>
+	<TransportPodDestinationRequiresSignalJammer>目的地需要訊號干擾器。</TransportPodDestinationRequiresSignalJammer>
+
+	<!-- 遠行隊 -->
+	<CaravanMovementSpeedShuttle>正在乘坐飛船旅行</CaravanMovementSpeedShuttle>
+	<CaravanShuttleFuel>飛船燃料</CaravanShuttleFuel>
+	<NoFuelInCaravan>遠行隊中沒有燃料</NoFuelInCaravan>
+
+	<!-- 抵達 -->
+	<MessageShuttleArrivedContentsLost>飛船已抵達，但貨物已遺失。</MessageShuttleArrivedContentsLost>
+</LanguageData>

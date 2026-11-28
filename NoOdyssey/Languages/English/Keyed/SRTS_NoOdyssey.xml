@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+	<!--
+		These strings belong to the vanilla Odyssey passenger shuttle code, but the
+		SRTS autopatcher turns SRTS ships into Building_PassengerShuttle and uses
+		CompShuttle without requiring Odyssey. Without the DLC its language data is
+		not loaded, so vanilla code would display raw keys such as
+		"CommandRefuelShuttleFromCargo" or "FuelAmount". This folder is only loaded
+		when Odyssey is not active (see LoadFolders.xml), so it never overrides the
+		official Odyssey translations.
+	-->
+
+	<!-- World map launch cost -->
+	<FuelAmount>{0} {1}</FuelAmount>
+
+	<!-- Passenger shuttle gizmos -->
+	<CommandRefuelShuttle>Refuel shuttle</CommandRefuelShuttle>
+	<CommandRefuelShuttleFromCargo>Refuel from cargo</CommandRefuelShuttleFromCargo>
+	<CommandRefuelShuttleFromCargoDesc>Refuel the shuttle using fuel stored in its cargo hold.</CommandRefuelShuttleFromCargoDesc>
+	<NoFuelInShuttle>No fuel in shuttle</NoFuelInShuttle>
+	<ShuttleFullyFueled>Shuttle is fully fueled</ShuttleFullyFueled>
+	<RefuelShuttleCount>Refuel shuttle with {0} chemfuel</RefuelShuttleCount>
+
+	<!-- Launch / loading -->
+	<CommandShuttleNoPilot>Needs a pilot</CommandShuttleNoPilot>
+	<ConfirmShuttleNotEnoughFuelToReturn>The shuttle has {0} chemfuel, but {1} is needed for a return trip. Launch anyway?</ConfirmShuttleNotEnoughFuelToReturn>
+	<CannotLoadIntoShuttle>Cannot load {0} into the shuttle</CannotLoadIntoShuttle>
+	<TransportPodDestinationRequiresSignalJammer>Destination requires a signal jammer.</TransportPodDestinationRequiresSignalJammer>
+
+	<!-- Caravans -->
+	<CaravanMovementSpeedShuttle>Traveling in a shuttle</CaravanMovementSpeedShuttle>
+	<CaravanShuttleFuel>Shuttle fuel</CaravanShuttleFuel>
+	<NoFuelInCaravan>No fuel in caravan</NoFuelInCaravan>
+
+	<!-- Arrival -->
+	<MessageShuttleArrivedContentsLost>The shuttle arrived, but its contents were lost.</MessageShuttleArrivedContentsLost>
+</LanguageData>
