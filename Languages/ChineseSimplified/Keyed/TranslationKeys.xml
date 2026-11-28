@@ -58,6 +58,7 @@
 		<BoardSRTS>登上{0}</BoardSRTS>
 		<JoinSRTSGroup>加入登船小组</JoinSRTSGroup>
 		<SRTSNoPilot>飞船需要有人驾驶</SRTSNoPilot>
+		<SRTSRequiredPilots>{0} 至少需要 {1} 名驾驶员</SRTSRequiredPilots>
 		<NotEnoughPilots>驾驶员人数不足</NotEnoughPilots>
 		<TooManyPilots>乘客过多</TooManyPilots>
 		<BombRunStarted>开始轰炸。</BombRunStarted>
@@ -70,4 +71,26 @@
 		<CommandLaunchOrbitDesc>发射到轨道上的位置</CommandLaunchOrbitDesc>
 		<BombTarget>轰炸目标</BombTarget>
 		<BombTargetDesc>在一张地图上选择一个目标以投弹。</BombTargetDesc>
+
+		<!--1.6 奥德赛更新-->
+		<SRTSPawnsLimitExceeded>乘客数量超出上限</SRTSPawnsLimitExceeded>
+		<SRTSSelectLandingSpot>选择着陆点</SRTSSelectLandingSpot>
+		<SRTSLandHere>在此着陆</SRTSLandHere>
+		<SRTSCannotLandHere>无法在此着陆</SRTSCannotLandHere>
+		<SRTSBombRunTrajectoryIsNotValid>轰炸轨迹无效！</SRTSBombRunTrajectoryIsNotValid>
+		<SRTSChangeBombRunTrajectory>更改轨迹</SRTSChangeBombRunTrajectory>
+		<SRTSBombAndFormCaravan>投弹后在外组建远行队</SRTSBombAndFormCaravan>
+		<SRTSBombAndGoBackToHome>投弹后返回基地</SRTSBombAndGoBackToHome>
+		<SRTSCannotFindHomePoint>没有可返回的地点</SRTSCannotFindHomePoint>
+		<SRTSHomeBeyondMaximumRange>超出最大航程</SRTSHomeBeyondMaximumRange>
+		<SRTSBombAndLandHere>投弹后在此着陆</SRTSBombAndLandHere>
+		<SRTSSendBombRun>派出轰炸</SRTSSendBombRun>
+		<SRTSAbort>中止</SRTSAbort>
+		<SRTSNotAbleToLandInSpace>无法在太空中着陆。</SRTSNotAbleToLandInSpace>
+		<SRTSCooldown>发射冷却</SRTSCooldown>
+		<SRTSLegacyAutopatcher>旧版附加内容自动修补（需重启游戏）</SRTSLegacyAutopatcher>
+		<SRTSLegacyAutopatcherTooltip>为旧版附加内容启用自动修补。需要重启游戏。</SRTSLegacyAutopatcherTooltip>
+		<SRTSNoBombsLoaded>未装载炸弹</SRTSNoBombsLoaded>
+		<SRTSForceLegacyConverters>强制转换旧版飞船</SRTSForceLegacyConverters>
+		<SRTSForceLegacyConvertersTooltip>可能有助于修复 SRTS 与奥德赛更新后出问题的飞船，但会增加加载时间。若无报错，建议关闭。</SRTSForceLegacyConvertersTooltip>
 	</LanguageData>

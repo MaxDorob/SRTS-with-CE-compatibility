@@ -73,6 +73,7 @@
 	
 	<!-- Messages -->
 	<SRTSNoPilot>Cannot send SRTS without a Pilot.</SRTSNoPilot>
+	<SRTSRequiredPilots>{0} requires at least {1} pilot(s).</SRTSRequiredPilots>
 	<NotEnoughPilots>Not enough pilots to launch</NotEnoughPilots>
 	<TooManyPilots>Too many colonists to launch</TooManyPilots>
 	<BombRunStarted>Bomb run has begun.</BombRunStarted>
